@@ -1,0 +1,11 @@
+csv_file = '68b1acd44f393_Sample_Support_Emails_Dataset (1).csv'
+
+with open(csv_file, 'r', encoding='utf-8') as file:
+    for line in file:
+        print(line.strip())
+from google.colab import files
+
+uploaded = files.upload()
+
+for fn in uploaded.keys():
+  print(f'User uploaded file "{fn}" with length {len(uploaded[fn])} bytes')
